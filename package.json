@@ -1,0 +1,14 @@
+{
+  "name": "totp-viewer",
+  "version": "1.0.0",
+  "description": "Simple TOTP viewer for clients",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "otpauth": "^9.3.2"
+  }
+}
